@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#F4F9FF" id="metaThemeColor">
+  <meta name="description" content="هدية سينمائية للأخ والصاحب الجدع">
+  <title>أخويا وصاحبي | حكاية عِشرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="locked">
+  <div class="ambient"></div>
+
+  <header class="nav">
+    <a class="logo" href="#home"><span>✦</span> أخويا وصاحبي</a>
+    <nav>
+      <a href="#story">الحكاية</a>
+      <a href="#gallery">ذكرياتنا</a>
+      <a href="#promise">العِشرة</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-toggle" aria-label="تبديل الوضع الليلي والنهاري" title="تبديل المظهر">
+        <span class="theme-icon" id="themeIcon">🌙</span>
+        <span class="theme-label" id="themeLabel">داكن</span>
+      </button>
+      <a class="nav-cta" href="#gift">المفاجأة</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow">إلى الناس اللي وجودها سند</span>
+        <h1>أخويا <em>وصاحبي</em></h1>
+        <div class="gold-rule"></div>
+        <p>مش كل أخ لازم يكون من نفس الدم… ساعات المواقف بتخلق أخوة عمرها ما تتنسي.</p>
+        <div class="hero-buttons">
+          <button id="start" class="primary">ابدأ الحكاية <span>♥</span></button>
+        </div>
+        <div class="scroll-hint" id="scrollHint">اضغط على «ابدأ الحكاية» لفتح القصة وتشغيل الموسيقى <b>✦</b></div>
+      </div>
+    </section>
+
+    <div id="storyContent" class="story-content" hidden>
+      <section class="intro section" id="story">
+        <div class="section-head">
+          <span class="eyebrow">A STORY OF BROTHERHOOD</span>
+          <h2>في ناس وجودها <em>نعمة</em></h2>
+          <p>مش محتاجين صور كتير عشان نثبت المحبة… لكن كل لحظة حلوة تستاهل تتحكي.</p>
+        </div>
+        <div class="message-grid">
+          <article class="message-card">
+            <span class="card-icon">♛</span>
+            <small>إلى أخويا</small>
+            <h3>أخويا وسندي</h3>
+            <p>أنت الضهر اللي بيميلش، والنعمة اللي بحمد ربنا عليها. مهما الدنيا اتغيرت، هتفضل أخويا وحبيبي وأقرب الناس لقلبي.</p>
+            <button class="text-btn" data-message="brother">اقرأ الرسالة كاملة <b>←</b></button>
+          </article>
+          <article class="message-card friend">
+            <span class="card-icon">✦</span>
+            <small>إلى صاحبي الجدع</small>
+            <h3>صاحب المواقف</h3>
+            <p>الجدعنة مش كلام بيتقال؛ الجدعنة موقف وسند ووجود وقت ما الدنيا تضيق. العِشرة معاك مكسب كبير.</p>
+            <button class="text-btn" data-message="friend">اقرأ الرسالة كاملة <b>←</b></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery-section section" id="gallery">
+        <div class="section-head">
+          <span class="eyebrow">MOMENTS THAT MATTER</span>
+          <h2>حكاياتنا في <em>صور</em></h2>
+          <p>من قعدة بسيطة لضحكة من القلب… أجمل اللحظات هي اللي بنكون فيها سوا.</p>
+        </div>
+        <div class="gallery" id="galleryGrid"></div>
+      </section>
+
+      <section class="promise-section section" id="promise">
+        <div class="promise-inner">
+          <span class="eyebrow">A PROMISE THAT LASTS</span>
+          <div class="handshake">🤝</div>
+          <h2>المواقف هي اللي <em>بتثبت</em></h2>
+          <blockquote>«الصاحب الجدع أخ، والأخ الحقيقي سند… والاتنين رزق من ربنا.»</blockquote>
+          <p>ربنا يديم الود، ويحفظ الضحكة، ويخلّي العِشرة دايمًا أقوى من أي بُعد.</p>
+        </div>
+      </section>
+
+      <section class="gift-section section" id="gift">
+        <div class="section-head">
+          <span class="eyebrow">ONE LAST THING</span>
+          <h2>لسه في <em>مفاجأة</em></h2>
+          <p id="giftHint">اضغط على صندوق الهدية عشان تفتحها…</p>
+        </div>
+
+        <div class="gift-stage">
+          <button id="giftBox" class="gift-box" aria-label="افتح الهدية">
+            <span class="gift-glow"></span>
+            <span class="gift-bow">
+              <i></i><i></i>
+            </span>
+            <span class="gift-lid"></span>
+            <span class="gift-body"></span>
+            <span class="gift-ribbon-v"></span>
+            <span class="gift-ribbon-h"></span>
+          </button>
+
+          <div id="finalMessage" class="final-card" hidden>
+            <div class="final-badge">✦ رسالة من القلب ✦</div>
+            <p class="final-lead">يمكن الهدية بسيطة، لكن مكانتكم عندي أكبر من أي كلام يقدر يوصفها.</p>
+            <div class="final-divider"></div>
+            <p class="final-sub">وجودكم في حياتي هو المكسب الحقيقي، وكل موقف جمعنا هيفضل محفور في القلب عمره ما يتنسي.</p>
+            <div class="final-sign">
+              <span>شكرًا إنكم في حياتي</span>
+              <strong>أخويا وصاحبي… للأبد ❤️</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="siteFooter" hidden>اتعملت بمحبة <span>♥</span> — أخويا وصاحبي للأبد</footer>
+
+  <!-- المشغل الجانبي الثابت (يظهر بعد بدء الحكاية) -->
+  <audio id="audioPlayer" preload="metadata"></audio>
+  <aside class="floating-player" id="floatingPlayer" aria-label="مشغل الأغاني الثابت" hidden>
+    <div class="floating-top">
+      <span class="floating-note" id="floatEqualizer">♫</span>
+      <div class="floating-meta">
+        <strong id="floatTrackTitle">أنا لما صاحبت اخترت اللي يكبرني</strong>
+        <small id="floatTrackArtist">الأغنية 1 من 4</small>
+      </div>
+      <button class="float-collapse" id="floatCollapse" aria-label="تصغير المشغل" title="تصغير / توسيع">−</button>
+    </div>
+
+    <div class="float-tracks" id="floatTrackChips"></div>
+
+    <input class="float-seek" id="floatSeek" type="range" min="0" max="1000" value="0" step="1" aria-label="تقديم وتأخير الأغنية">
+    <div class="float-times">
+      <span id="floatCurrent">0:00</span>
+      <span id="floatDuration">0:00</span>
+    </div>
+
+    <div class="float-controls">
+      <button id="floatRepeat" title="تكرار الأغنية" aria-label="تكرار">⟲</button>
+      <button id="floatPrev" title="الأغنية السابقة" aria-label="السابق">⏮</button>
+      <button id="floatPlay" class="float-play" title="تشغيل وإيقاف" aria-label="تشغيل وإيقاف">▶</button>
+      <button id="floatNext" title="الأغنية التالية" aria-label="التالي">⏭</button>
+      <button id="floatShuffle" title="تشغيل عشوائي" aria-label="خلط الأغاني">⤨</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card">
+      <button id="closeModal" class="close" aria-label="إغلاق">×</button>
+      <span class="eyebrow">كلام من القلب</span>
+      <p id="modalText"></p>
+    </div>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button id="lightClose" class="close" aria-label="إغلاق">×</button>
+    <button id="lightPrev" class="light-prev" aria-label="السابق">›</button>
+    <img id="lightImage" alt="لحظة من ذكرياتنا">
+    <p id="lightCaption"></p>
+    <button id="lightNext" class="light-next" aria-label="التالي">‹</button>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
